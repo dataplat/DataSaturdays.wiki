@@ -6,6 +6,7 @@ If you have a definite event:
 - Include the event name (city, i.e. Data Saturday Pordeone)
 - Include the event date
 - Include the event location, if physical
+- Include a description of your event, including multiple languages, if applicable.
 - Include Sessionize link for CFP
 - Include the Eventbrite (or other registration ) link
 - post or contact one of the admins with your contact information. We can use support@datasaturdays.com for now as a generic address
