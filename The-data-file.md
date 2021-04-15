@@ -4,7 +4,7 @@ The data file holds the data for your event. This is the file that you will upda
 
 It is best to use Visual Studio Code with [the YAML extension installed](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) to edit this code and to check the problems tab as this will quickly show you where there is malformed YAML. [This is explained further in the check your YAML page](check-your-yaml) 
 
-The file must be named exactly `datasaturday` plus the 4 digits with leading zeros of your event and with a `yml` extension. for example `datasaturday0007.yml`
+The file must be named exactly `datasaturday` plus the 4 digits with leading zeros of your event and with a `yml` extension. for example `datasaturday0005.yml`
 
 In this file paste all the following 
 
