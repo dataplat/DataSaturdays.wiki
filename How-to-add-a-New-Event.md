@@ -1,6 +1,6 @@
 # How to add a new event
 
-To add a new event, you will need to follow the steps below. We suggest that you use [Visual Studio Code](http://aka.ms/vscode) with the [YAML Extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) added.
+To add a new event, you will need to follow the steps below. We suggest that you use [Visual Studio Code](http://aka.ms/vscode) with the [YAML Extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) added. You will need to have installed Git from [https://git-scm.com](https://git-scm.com) as well
 
 - Fork the repository - [Instructions to fork a repository](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/)
 - Create a branch (so that your changes are separate) [The above post has instructions here to create a branch](https://blog.robsewell.com/blog/source%20control/jupyter%20notebooks/azure%20data%20studio/dbatools/dbachecks/how-to-fork-a-github-repository-and-contribute-to-an-open-source-project/#create-a-new-branch-for-your-changes)
