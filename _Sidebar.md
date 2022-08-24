@@ -2,3 +2,5 @@
    - [Create The Markdown file](Create-the-markdown-file)
    - [Create The Data File](The-data-file)
 - [Check your YAML](check-your-yaml) 
+- Updates
+  - [How to update your event](Update-your-event)
